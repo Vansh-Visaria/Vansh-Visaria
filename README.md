@@ -35,10 +35,10 @@
 
 ###  Latest Projects
 
+- **[Ageis AI  ](#)** -  An enterprise-grade AI-powered incident response, prediction, and simulation platform using a LLM to generate attack predictions, provide dynamic response playbooks, and run red team simulations without external data privacy concerns 
+- **[IoT-Pentest-Pro  ](#)** -  A fully automated, modular penetration testing framework for IoT devices, routers, IP cameras, smart home devices, and embedded devices and hardware
 - **[FortiChain: Physical Access Incident Response  ](#)** - A EDR for physical space that just as Endpoint Detection and Response secures IT environments, FortiChain integrates detection, investigation, and automated response for physical access security incidents
 - **[HackerZone - CTF Playground  ](#)** - A Capture The Flag website featuring various security challenges aimed at testing penetration testing and ethical hacking skills. Specifically designed for beginners to learn hands-on security concepts
-- **[Digital Forensics Toolkit ](#)** -  A comprehensive tool for forensic analysis and image processing 
-- **[Personalised IP-Logger    ](#)** -  A handy tool that allows to track IP address and track locations, provides IP lookup and lets you check what is my ip
 
 ---
 
